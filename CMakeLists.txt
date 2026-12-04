@@ -3,7 +3,7 @@
 cmake_minimum_required(VERSION 3.21)
 
 project(slick-stream-buffer
-        VERSION 2.1.0
+        VERSION 2.1.1
         DESCRIPTION "A C++ lock-free SPMC byte stream buffer"
         LANGUAGES CXX)
 
@@ -23,7 +23,7 @@ if (NOT slick-shm_FOUND)
     FetchContent_Declare(
         slick-shm
         GIT_REPOSITORY https://github.com/SlickQuant/slick-shm.git
-        GIT_TAG v0.1.6 # See https://github.com/SlickQuant/slick-shm/releases for latest version
+        GIT_TAG v0.1.7 # See https://github.com/SlickQuant/slick-shm/releases for latest version
     )
     FetchContent_MakeAvailable(slick-shm)
 else()

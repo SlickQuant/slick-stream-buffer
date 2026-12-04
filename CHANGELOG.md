@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.1 - 2026-12-03
+
+**Fixed**
+- Bumped slick-shm to v0.1.7, which fixes segment creation for named buffers on Windows x86: it
+  shifted a 32-bit `size_t` by 32 when splitting the size for `CreateFileMapping()`.
+
 ## v2.1.0 - 2026-10-08
 
 **Behavior change**
